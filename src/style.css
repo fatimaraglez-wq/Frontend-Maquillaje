@@ -1,0 +1,157 @@
+:root {
+  /* Paleta rosa y lila para temática de maquillaje */
+  --rosa: #f472b6;
+  --rosa-oscuro: #db2777;
+  --rosa-claro: #fce7f3;
+
+  --morado: #a78bfa;
+  --morado-oscuro: #7c3aed;
+  --morado-claro: #ede9fe;
+
+  --fondo: #fff7fb;
+  --texto: #4a2c40;
+  --blanco: #ffffff;
+}
+
+/* Fondo general suave */
+body {
+  background: linear-gradient(135deg, #fce7f3, #fdf2f8, #ede9fe);
+  color: var(--texto);
+  min-height: 100vh;
+}
+
+/* Botones principales */
+.btn-rosa {
+  background-color: var(--rosa);
+  border-color: var(--rosa);
+  color: #fff;
+  transition: all 0.2s ease;
+}
+
+.btn-rosa:hover,
+.btn-rosa:focus {
+  background-color: var(--rosa-oscuro);
+  border-color: var(--rosa-oscuro);
+  color: #fff;
+}
+
+.btn-outline-rosa {
+  border-color: var(--rosa);
+  color: var(--rosa-oscuro);
+}
+
+.btn-outline-rosa:hover {
+  background-color: var(--rosa);
+  color: #fff;
+}
+
+/* Navbar superior */
+.navbar-rosa {
+  background: linear-gradient(90deg, #ec4899, #f472b6, #a78bfa);
+  box-shadow: 0 4px 16px rgba(219, 39, 119, 0.2);
+}
+
+.navbar-rosa .navbar-brand,
+.navbar-rosa .nav-link {
+  color: #fff;
+  font-weight: 500;
+}
+
+.navbar-rosa .nav-link:hover,
+.navbar-rosa .nav-link.active {
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+}
+
+/* Tarjetas */
+.tarjeta {
+  background: var(--blanco);
+  border: 1px solid var(--rosa-claro);
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(244, 114, 182, 0.14);
+}
+
+/* Encabezado de inicio */
+.hero {
+  background: linear-gradient(135deg, #f472b6, #ec4899, #a78bfa);
+  color: #fff;
+  border-radius: 20px;
+}
+
+/* Iconos circulares */
+.icono-circulo {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--rosa-claro);
+  color: var(--rosa-oscuro);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+}
+
+/* Miniatura de imagen en tabla */
+.miniatura-producto {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid var(--rosa-claro);
+  background: var(--rosa-claro);
+}
+
+/* Imagen grande en detalle */
+.imagen-detalle {
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  max-height: 420px;
+  object-fit: cover;
+  background: var(--rosa-claro);
+}
+
+/* Etiquetas */
+.badge-rosa {
+  background-color: var(--rosa-claro);
+  color: var(--rosa-oscuro);
+}
+
+.badge-morado {
+  background-color: var(--morado-claro);
+  color: var(--morado-oscuro);
+}
+
+/* Tablas */
+.table thead {
+  background-color: var(--rosa-claro);
+  color: var(--rosa-oscuro);
+}
+
+/* Modal flotante con fondo oscuro translúcido */
+.modal-flotante {
+  position: fixed;
+  inset: 0;
+  background: rgba(45, 20, 38, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 1050;
+}
+
+.modal-flotante-caja {
+  width: 100%;
+  max-width: 560px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+/* Pantalla 404 */
+.error-codigo {
+  font-size: 6rem;
+  font-weight: 800;
+  color: var(--rosa);
+  line-height: 1;
+}
